@@ -1,0 +1,12 @@
+# dataset and generated files
+data/*
+!data/README.md
+outputs/
+*.keras
+*.h5
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
